@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Game"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/maroon_primary"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"
+            android:padding="8dp" />
+
+        <!-- Thumbnail Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Game Thumbnail"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp" />
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal">
+
+                <ImageView
+                    android:id="@+id/ivThumbnailPreview"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:background="@drawable/edittext_background"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Select thumbnail" />
+
+                <ImageButton
+                    android:id="@+id/fabEditImage"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_alignBottom="@id/ivThumbnailPreview"
+                    android:layout_alignEnd="@id/ivThumbnailPreview"
+                    android:layout_marginBottom="-12dp"
+                    android:layout_marginEnd="-12dp"
+                    android:src="@drawable/ic_edit"
+                    android:background="@drawable/button_maroon"
+                    android:padding="12dp"
+                    android:contentDescription="Edit Image"
+                    android:scaleType="centerInside"
+                    android:elevation="6dp"
+                    android:clipToOutline="true"
+                    android:outlineProvider="background" />
+
+            </RelativeLayout>
+        </LinearLayout>
+
+        <!-- Game Info Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <!-- Game Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Game Title"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/etTitle"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="16dp"
+                android:hint="Enter game title"
+                android:maxLines="1"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:textSize="14sp"
+                android:background="@drawable/edittext_background"
+                android:inputType="text"
+                android:imeOptions="actionDone"/>
+
+            <!-- Description -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Game Description"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/etDescription"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginBottom="16dp"
+                android:hint="Enter game description"
+                android:gravity="top"
+                android:inputType="textMultiLine"
+                android:background="@drawable/edittext_background"
+                android:padding="12dp" />
+
+            <!-- Category -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Category"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <Spinner
+                android:id="@+id/spinnerCategory"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="8dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:background="@drawable/edittext_background"
+                android:spinnerMode="dropdown" />
+
+        </LinearLayout>
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:padding="16dp">
+
+            <Button
+                android:id="@+id/btnUpdate"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Update Game"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="@drawable/button_maroon"
+                android:textColor="@color/white"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/btnDelete"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Delete Game"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="@drawable/button_delete"
+                android:textColor="@color/white" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
